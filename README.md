@@ -45,7 +45,7 @@ Git • GitHub • Linux • VS Code • Android Studio • Jupyter Notebook
 - AI-assisted appointment scheduling
 - Medical analytics
 
-➡️ https://github.com/Ranwael/MedSync
+➡️ https://github.com/Ranwael/MedSync_GradProj
 
 ---
 
@@ -73,6 +73,30 @@ Deep learning project exploring emotion recognition using:
 
 ➡️ https://github.com/Ranwael/Multimodal-Emotion-Recognition
 
+## ✈️ Flight Delay Analysis
+
+Machine learning project that predicts flight delays through data preprocessing, feature engineering, and predictive modeling.
+
+**Highlights**
+
+- Data cleaning & preprocessing
+- Exploratory Data Analysis (EDA)
+- Feature Engineering
+- Machine Learning
+- Model Evaluation
+- Data Visualization
+
+**Technologies**
+
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Seaborn
+
+➡️ https://github.com/Ranwael/Flight_Delay_Analysis
+
 ---
 
 ## 🍽️ Queb
@@ -83,7 +107,7 @@ Full-stack restaurant web application built with
 - Node.js
 - MongoDB
 
-➡️ https://github.com/Ranwael/Queb
+➡️ https://github.com/Ranwael/Queb_react_app
 
 ---
 
